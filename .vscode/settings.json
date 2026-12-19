@@ -1,35 +1,55 @@
 {
-    "cSpell.words": [
-        "CEINTL",
-        "cloudflared",
-        "codespacegen",
-        "ConoHa",
-        "davidanson",
-        "dbaeumer",
-        "dearu",
-        "desumasu",
-        "dockercompose",
-        "Dokploy",
-        "ENOENT",
-        "errorlens",
-        "esbenp",
-        "frontmatter",
-        "gcompat",
-        "githubcodespaces",
-        "githubpages",
-        "jawandarajbir",
-        "joshi",
-        "journalctl",
-        "llms",
-        "moonbit",
-        "pablish",
-        "Qiita",
-        "shll",
-        "textlint",
-        "textlintrc",
-        "tzdata",
-        "workerd",
-        "Zenn",
-        "Zerotaskx"
-    ],
+  "cSpell.words": [
+    "CEINTL",
+    "cloudflared",
+    "codespacegen",
+    "ConoHa",
+    "davidanson",
+    "dbaeumer",
+    "dearu",
+    "desumasu",
+    "dockercompose",
+    "Dokploy",
+    "ENOENT",
+    "errorlens",
+    "esbenp",
+    "frontmatter",
+    "gcompat",
+    "githubcodespaces",
+    "githubpages",
+    "jawandarajbir",
+    "joshi",
+    "journalctl",
+    "llms",
+    "moonbit",
+    "pablish",
+    "Qiita",
+    "shll",
+    "textlint",
+    "textlintrc",
+    "tzdata",
+    "workerd",
+    "Zenn",
+    "Zerotaskx"
+  ],
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "oxc.disableNestedConfig": true,
+  "oxc.fmt.disableNestedConfig": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.oxc": "explicit"
+  }
 }

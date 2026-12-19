@@ -16,6 +16,7 @@
         "username.errorlens",
         "davidanson.vscode-markdownlint",
         "yzhang.markdown-all-in-one",
+        "VoidZero.vite-plus-extension-pack"
       ]
     }
   }
